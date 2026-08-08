@@ -1,0 +1,6 @@
+{
+  "name": "Nafees Hosiery",
+  "description": "Premium Quality Hosiery at Wholesale Prices - E-Commerce Store & Admin Panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
